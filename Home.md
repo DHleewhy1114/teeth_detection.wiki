@@ -29,7 +29,7 @@ contact
 `contact@example.com`
 <br/>
 <center>
-[nextpage >](https://github.com/DHleewhy1114/teeth_detection/wiki/test-new-page)|
+[nextpage >](https://github.com/DHleewhy1114/teeth_detection/wiki/test-new-page)
 </center>
 
 ***
