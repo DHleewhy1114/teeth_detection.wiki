@@ -28,8 +28,7 @@ for h2 title
 contact
 `contact@example.com`
 <br/>
-<center>
 [nextpage](https://github.com/DHleewhy1114/teeth_detection/wiki/test-new-page)
-</center>
+
 
 ***
